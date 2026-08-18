@@ -1,13 +1,13 @@
 let drink ="balram"
 
-let cups =Math.random() >0.5 ?10 : 5 ;
+let cups = Math.random() >0.5 ?10 : 5 ;
 
 let channelName :"chaiaurcode"
+ // chaiFalvour =1233  inference
 
+let chaiFalvour:string =" masala chai"
+ chaiFalvour = "ginger chai"
 
-let chaiFalvour:string =" masila chai"
- chaiFalvour = "giner chai"
+ //annotations
 
- //annotation 
-
- let chaiorder :boolean
+ let chaiorder :boolean =true ;
