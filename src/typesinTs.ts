@@ -11,3 +11,27 @@ let chaiFalvour:string =" masala chai"
  //annotations
 
  let chaiorder :boolean =true ;
+
+
+
+ 
+  // in  
+
+
+  type Ad = {
+    name: string;
+    permissions: string[];
+  };
+  
+  type Users = {
+    name: string;
+  };
+
+
+  function handles(person: Ad | Users) {
+    if ("permissions" in person) {
+      console.log(person.permissions);
+    } else {
+      console.log(person.name);
+    }
+  }
